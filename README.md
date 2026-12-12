@@ -39,6 +39,14 @@ One rule per prompt, read off where the models broke.
 6. **A trend is choreography, not a look** ([Storm](prompts/storm-crowd-dance.md)). The best take got the gym, the uniforms and the stoic lead. No model got the synchronised crowd. Clone a trend from a driving clip with motion transfer, not from text.
 7. **A performance format lives on the audio** ([rapper on orange](prompts/rapper-on-orange.md)). Text alone gets the set and the outfit. Drive the take with the track so the mouth and the hands follow the verse.
 
+## Use it as an agent skill
+
+[`skills/ai-video-ad-prompt`](skills/ai-video-ad-prompt/SKILL.md) packs the model picks and the seven rules into an Agent Skill for Claude Code, Codex, Cursor, Gemini CLI and Copilot:
+
+```bash
+npx skills add sprites-ai/ai-video-ad-prompts
+```
+
 ## What makes a good AI video prompt for an ad?
 
 Write it like a shot note: format and framing, the subject, the setting and light, the action beat by beat, the camera move, and the finish. Quote any text that must appear. Say what the shot is not, for example "not cinematic" for UGC.
