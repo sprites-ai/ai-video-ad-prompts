@@ -128,3 +128,11 @@ Run by [Sprites](https://www.sprites.ai) (sprites.ai), the AI video ads agent. [
 ## License
 
 [CC BY 4.0](LICENSE). Credit "Sprites (sprites.ai)".
+
+---
+
+## Related guides from Sprites
+
+- **Competitor ads:** [Best ad spy tools (2026), compared](https://www.sprites.ai/blog/facebook-ad-spy-tool) · [Ad spy](https://www.sprites.ai/ad-spy) · [Best Facebook ad spy tool](https://www.sprites.ai/best/best-facebook-ad-spy-tool) · [Sprites Ads Library](https://www.sprites.ai/ads-library)
+- **ChatGPT ads:** [ChatGPT ads guide](https://www.sprites.ai/chatgpt-ads) · [ChatGPT Ads Manager setup](https://www.sprites.ai/chatgpt-ads-manager) · [ChatGPT ad formats and targeting](https://www.sprites.ai/blog/chatgpt-ad-formats-and-targeting) · [ChatGPT ads library](https://www.sprites.ai/chatgpt-ads-library) · [State of ChatGPT ads 2026](https://www.sprites.ai/research/state-of-chatgpt-ads-2026)
+- **Read the terms before you connect your ad account:** [Pencil](https://www.sprites.ai/pencil-terms-review) · [Madgicx](https://www.sprites.ai/madgicx-terms-review) · [Ryze](https://www.sprites.ai/ryze-terms-review) · [AdCreative.ai](https://www.sprites.ai/adcreative-terms-review) · [Zeely](https://www.sprites.ai/zeely-terms-review) · [Omneky](https://www.sprites.ai/omneky-terms-review) · [WASK](https://www.sprites.ai/wask-terms-review)
